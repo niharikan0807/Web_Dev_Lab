@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niharika's Bio Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f4f0fa;
+            color: #30243d;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #241332, #75438f);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            color: #eadcf5;
+            margin-top: 10px;
+        }
+
+        nav {
+            background: #30203f;
+            padding: 17px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e8a6db;
+        }
+
+        main {
+            width: 85%;
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        section {
+            background: white;
+            padding: 28px;
+            margin: 25px 0;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(60, 30, 80, 0.08);
+            border-left: 5px solid #9b65b5;
+            transition: 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(60, 30, 80, 0.13);
+        }
+
+        h2 {
+            color: #75438f;
+            margin-bottom: 12px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        section a {
+            color: #8b4ca8;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        section a:hover {
+            color: #d06cae;
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #241332;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+                font-size: 14px;
+            }
+
+            main {
+                width: 92%;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Biography</h1>
+        <p>Welcome to Niharika's Personal Portfolio!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#skills">Skills</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome</h2>
+            <p>
+                Hello! I am Niharika. Welcome to my personal
+                biography page where you can learn more about
+                me, my interests, hobbies and skills.
+            </p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                My name is Niharika. I am a Computer Science
+                student interested in technology, programming
+                and web development. I enjoy learning new things,
+                exploring creative ideas and improving my
+                technical skills.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>You can connect with me through my professional profiles.</p>
+
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/niharika-murthy-n-767935427/"
+                   target="_blank" rel="noopener noreferrer">
+                    My LinkedIn Profile
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/niharikan0807"
+                   target="_blank" rel="noopener noreferrer">
+                    My GitHub Profile
+                </a>
+            </p>
+        </section>
+
+        <section id="hobbies">
+            <h2>My Hobbies</h2>
+            <p>
+                In my free time, I enjoy listening to music,
+                exploring new technologies, learning new things
+                and discovering creative ideas.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <p>
+                I am learning HTML, CSS, Java and JavaScript.
+                I am also interested in problem-solving,
+                communication, teamwork and creative thinking.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Niharika. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niharika | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f0fa;
+            color: #352842;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #30203f;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h2 {
+            color: #e7c8f2;
+            margin-bottom: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            flex-wrap: wrap;
+            background-color: #e8dcf1;
+            padding: 16px;
+        }
+
+        nav a {
+            color: #603d7b;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #b45f9c;
+        }
+
+        h1 {
+            color: #38244d;
+            font-size: 36px;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 30px 0 20px;
+            color: #80549c;
+        }
+
+        section {
+            padding: 35px 8%;
+        }
+
+        .home {
+            background: linear-gradient(135deg, #e8d8f2, #f8e8f4);
+            padding: 65px 8%;
+        }
+
+        .home h1 span {
+            color: #a34e91;
+        }
+
+        .home h2 {
+            text-align: left;
+            margin: 12px 0;
+        }
+
+        .home p {
+            max-width: 650px;
+            margin-bottom: 20px;
+        }
+
+        .about {
+            background: white;
+            margin: 20px;
+            border-radius: 12px;
+        }
+
+        .about p {
+            margin-bottom: 15px;
+        }
+
+        #skills {
+            background: #eee5f5;
+        }
+
+        .skills-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skills-list span {
+            background: #80549c;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .skills-list span:hover {
+            background: #b16eae;
+            transform: translateY(-4px);
+        }
+
+        .projects {
+            background: white;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 25px 0;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #f7f1fb;
+            border: 1px solid #dfc9ed;
+            border-radius: 14px;
+            width: 280px;
+            padding: 25px;
+            text-align: center;
+            transition: 0.3s;
+            box-shadow: 0 4px 12px rgba(48, 32, 63, 0.07);
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 18px rgba(48, 32, 63, 0.15);
+        }
+
+        .card h3 {
+            color: #75438f;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #554a60;
+            font-size: 15px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #80549c;
+            color: white;
+            text-decoration: none;
+            padding: 11px 22px;
+            border-radius: 25px;
+            margin: 8px 8px 8px 0;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #503267;
+        }
+
+        .contact {
+            background: #eee5f5;
+        }
+
+        .contact p {
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background-color: #30203f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                gap: 14px;
+            }
+
+            nav a {
+                font-size: 14px;
+            }
+
+            section {
+                padding: 30px 6%;
+            }
+
+            .about {
+                margin: 12px;
+            }
+
+            h1 {
+                font-size: 29px;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Niharika's Portfolio</h2>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="home" id="home">
+        <h1>Hi, I'm <span>Niharika</span></h1>
+
+        <h2>Computer Science Student</h2>
+
+        <p>
+            I am interested in technology and enjoy learning
+            how websites are created. I like practising
+            different coding concepts and trying out new ideas.
+        </p>
+
+        <a href="#projects" class="button">Explore My Work</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I'm Niharika, a student who enjoys learning about
+            computers and programming. I am interested in
+            creating websites and understanding how they work.
+        </p>
+
+        <p>
+            I spend time practising coding and exploring
+            different ways to improve my knowledge. My goal
+            is to become more confident in technology.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Learning Skills</h2>
+
+        <div class="skills-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Java</span>
+            <span>Python</span>
+            <span>Web Design</span>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2>My Work</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    A personal website where I can share
+                    information about myself, my interests
+                    and the skills I am learning.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Movie Quiz Concept</h3>
+
+                <p>
+                    A movie-based quiz idea where users can
+                    answer questions using hints and pictures
+                    to test their movie knowledge.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Web Design Practice</h3>
+
+                <p>
+                    A simple activity where I practise
+                    arranging page sections and using
+                    different styles to design a website.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+            Thank you for checking out my portfolio.
+            You can visit my profiles using the links below.
+        </p>
+
+        <p><b>GitHub:</b> niharikan0807</p>
+
+        <a href="https://github.com/niharikan0807"
+           class="button" target="_blank" rel="noopener noreferrer">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/niharika-murthy-n-767935427/"
+           class="button" target="_blank" rel="noopener noreferrer">
+            LinkedIn
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Niharika. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
